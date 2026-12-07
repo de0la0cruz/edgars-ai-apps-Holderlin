@@ -245,7 +245,20 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#f5dfbd}summary{cursor:poi
 <label>Filter nodes: <input type="search" id="filter"></label><nav aria-label="Apps">''']
     for a, (name, _) in APPS.items():
         parts.append(f'<a href="#{a}">{x(name)}</a> &nbsp; ')
+    gallery_path = graph.root / "gallery.json"
+    if gallery_path.is_file():
+        parts.append('<a href="#gallery">VM Gallery</a>')
     parts.append("</nav>")
+    if gallery_path.is_file():
+        entries = json.loads(gallery_path.read_text(encoding="utf-8"))["videos"]
+        parts.append('<section id="gallery"><h2>VM Gallery</h2>'
+                     '<p>Production and Apple Photos are tracked separately. '
+                     'Originals and private transfer locations stay off the dashboard.</p>')
+        for row in entries:
+            parts.append(f'<article><details><summary>{x(row["title"])} '
+                         f'<small>{x(row["production"])} | Photos: {x(row["apple_photos"])}</small></summary>'
+                         f'<p>{x(row["notes"])}</p></details></article>')
+        parts.append('</section>')
     for a, (name, theme) in APPS.items():
         parts.append(f'<section id="{a}"><h2>{x(name)}</h2><p>{x(theme)}.</p>'
                      f'<p><code>python3 holderlin.py play {a}</code></p>')

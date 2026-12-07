@@ -98,7 +98,7 @@ To mirror the **app only**, first review Git status and commit only intended
 app/index files. Generate a new dated bundle on the VM and verify it:
 
 ```sh
-git bundle create Holderlin-app-YYYYMMDD.bundle main
+git bundle create Holderlin-app-YYYYMMDD.bundle main HEAD
 git bundle verify Holderlin-app-YYYYMMDD.bundle
 ```
 
@@ -107,7 +107,7 @@ On each connected Mac, choose a private local project directory. For a first
 mirror:
 
 ```sh
-git clone Holderlin-app-YYYYMMDD.bundle Holderlin
+git clone --branch main Holderlin-app-YYYYMMDD.bundle Holderlin
 cd Holderlin
 git remote remove origin  # optional: avoid a stale transfer-file remote
 python3 holderlin.py check

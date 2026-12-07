@@ -16,9 +16,13 @@ SHA = re.compile(r"[a-f0-9]{64}")
 
 
 def fingerprint(path):
+    hasher = hashlib.sha256()
+    size = 0
     with path.open("rb") as f:
-        sha = hashlib.file_digest(f, "sha256").hexdigest()
-    return {"bytes": path.stat().st_size, "sha256": sha}
+        for chunk in iter(lambda: f.read(1024 * 1024), b""):
+            hasher.update(chunk)
+            size += len(chunk)
+    return {"bytes": size, "sha256": hasher.hexdigest()}
 
 
 def read_gallery(root):
