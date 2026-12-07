@@ -130,3 +130,15 @@ importing any sensitive history (or intentionally keep approved private
 history in a separate local repository). No public Git remote is needed.
 
 See [TEAM-SOP.md](TEAM-SOP.md) for the six-worker operating procedure.
+
+## Operations snapshot
+
+```sh
+python3 crew_dashboard.py operations.html
+```
+
+Open `operations.html` to see the seven lane assignments, status filters,
+and next steps. `crew.json` is a manually verified snapshot, not worker
+telemetry. Update the timestamp and corresponding facts together.
+The names Hölderlin 1–6 are worker roles, Hölderlin 7 is the coordinator,
+and Pokémon names apply only to the mini-apps.

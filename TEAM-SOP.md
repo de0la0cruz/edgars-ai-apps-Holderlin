@@ -1,18 +1,18 @@
 # Hölderlin: six-worker operating SOP
 
-Hölderlin coordinates and reports progress. Use up to six workers only when
+Hölderlin 7, called Hölderlin for short, coordinates and reports progress. Use up to six workers only when
 separate work can actually proceed in parallel; use fewer for linked steps.
 Workers are assignments for a run, not always-on agents. No fixed speedup is
-promised.
+promised. Pokémon names belong to the thematic mini-apps only.
 
 | Worker | Owns |
 | --- | --- |
-| Lucario | Research, source checks and decisions awaiting evidence |
-| Rotom | Engineering, app changes and local tests |
-| Smeargle | Media preparation, edit, render and playback checks |
-| Porygon | Archives, Git commits, manifests and backup files |
-| Lapras | Authorized delivery, handoffs and live links |
-| Umbreon | Independent verification, receipts and duplicate checks |
+| Hölderlin 1 | Research, source checks and decisions awaiting evidence |
+| Hölderlin 2 | Engineering, app changes and local tests |
+| Hölderlin 3 | Media preparation, edit, render and playback checks |
+| Hölderlin 4 | Archives, Git commits, manifests and backup files |
+| Hölderlin 5 | Authorized delivery, handoffs and live links |
+| Hölderlin 6 | Independent verification, receipts and duplicate checks |
 
 1. Record goal, authorization, stopping condition, dependencies and exact
    output in the task node. Share only the context needed by each lane.

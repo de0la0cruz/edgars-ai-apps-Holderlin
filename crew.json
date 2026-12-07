@@ -1,0 +1,12 @@
+{
+  "updated_utc": "2026-12-07T21:39:00Z",
+  "lanes": [
+    {"id":7,"role":"Coordination","status":"In progress","summary":"Coordinate the app, media and family workflows; report only verified completion.","next":"Keep the queue, dependencies and blockers current."},
+    {"id":1,"role":"Research","status":"Verified","summary":"Located the Grace source material and found the original Fotos Fam instructions.","next":"Verify new sources as the next assignments begin."},
+    {"id":2,"role":"Engineering","status":"Verified","summary":"Built and tested the local app, Git graph and downloadable mirror package.","next":"Verify the app on each available Mac and test live Ollama inference."},
+    {"id":3,"role":"Media","status":"Ready for review","summary":"Produced the first Will of Grace preview with an English guide voice.","next":"Review the pilot before any release. The guide is not final narration."},
+    {"id":4,"role":"Archives","status":"In progress","summary":"Prepared an app-only Git bundle; the written-chat archive is separate.","next":"Report actual archive coverage; keep sensitive material out of the app mirror."},
+    {"id":5,"role":"Delivery","status":"Blocked","summary":"The pilot was delivered privately. The Fotos Fam send is paused because Chrome must close on the Mini.","next":"Clear the send condition without interrupting open work. Confirm Mac and Photos deliveries separately."},
+    {"id":6,"role":"Verification","status":"Verified","summary":"Checked the local app tests, bundle integrity and the available gallery asset checksums.","next":"Verify actual imports, installs and external sends when receipts exist."}
+  ]
+}
