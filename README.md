@@ -128,3 +128,5 @@ Compare that SHA to the VM main SHA on every host. If the mirror diverged,
 stop rather than reset/force. Copy only a clean app bundle built **before**
 importing any sensitive history (or intentionally keep approved private
 history in a separate local repository). No public Git remote is needed.
+
+See [TEAM-SOP.md](TEAM-SOP.md) for the six-worker operating procedure.
