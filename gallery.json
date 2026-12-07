@@ -1,0 +1,142 @@
+{
+  "scope": "Seed inventory from the current chat; not exhaustive.",
+  "version": 1,
+  "videos": [
+    {
+      "apple_photos": "unverified",
+      "assets": [
+        {
+          "bytes": 4008250,
+          "id": "grace-01-video",
+          "sha256": "179dc90c5738238264b92b2e1859bd9fae0b5ad1530ea659353d7cc32a2277fd",
+          "storage": "vm_external",
+          "type": "video"
+        },
+        {
+          "bytes": 1037,
+          "id": "grace-01-transcript",
+          "sha256": "ee312fb0ae7e796cb823ce71b6812b5cb6c7e05170b3c11b2aff502303634f41",
+          "storage": "vm_external",
+          "type": "transcript"
+        }
+      ],
+      "duration_seconds": 63,
+      "id": "grace-01",
+      "notes": "Completed illustrated pilot; English synthetic guide, not final narration.",
+      "production": "review",
+      "publication": null,
+      "title": "The Door We Didn’t Open"
+    },
+    {
+      "apple_photos": "unverified",
+      "assets": [],
+      "duration_seconds": null,
+      "id": "grace-02",
+      "notes": "Second film in The Will of Grace; no finished export identified.",
+      "production": "planned",
+      "publication": null,
+      "title": "Revelation, Not Ruin"
+    },
+    {
+      "apple_photos": "unverified",
+      "assets": [],
+      "duration_seconds": null,
+      "id": "grace-03",
+      "notes": "Third film in The Will of Grace; no finished export identified.",
+      "production": "planned",
+      "publication": null,
+      "title": "Leave the Throne Empty"
+    },
+    {
+      "apple_photos": "unverified",
+      "assets": [
+        {
+          "id": "lessons-101-video",
+          "storage": "private_library",
+          "type": "video"
+        }
+      ],
+      "duration_seconds": 459,
+      "id": "lessons-101",
+      "notes": "Full approved French dialogue; earlier verified export. Not copied into this repository.",
+      "production": "finished",
+      "publication": {
+        "state": "previously_verified_live"
+      },
+      "title": "101 Lessons Learned"
+    },
+    {
+      "apple_photos": "unverified",
+      "assets": [
+        {
+          "bytes": 1917016,
+          "id": "rhizome-027-video",
+          "sha256": "07d24580c634b5e3a96f99bee64b007b685ac964d69e05a12f151a66d5f477d4",
+          "storage": "vm_external",
+          "type": "video"
+        },
+        {
+          "bytes": 1882099,
+          "id": "rhizome-027-podcast-video",
+          "sha256": "280be7e1fe4337c35db19a60aa5f432f7cfda4a173adacefb032e4706d09bafb",
+          "storage": "vm_external",
+          "type": "video"
+        },
+        {
+          "bytes": 801373,
+          "id": "rhizome-027-podcast-audio",
+          "sha256": "652d7b9fb97cc8b073c6a3ec1286110e1701975ef244bc5e1797a34234c7e17d",
+          "storage": "vm_external",
+          "type": "audio"
+        }
+      ],
+      "duration_seconds": 50,
+      "id": "rhizome-027",
+      "notes": "Exact approved 50-second edition, not another episode 027 cut.",
+      "production": "finished",
+      "publication": {
+        "placements": 10,
+        "state": "verified_live",
+        "youtube_podcast": "https://youtu.be/wkTwLKfzWcg",
+        "youtube_short": "https://youtube.com/shorts/CAXFOdliyy8"
+      },
+      "title": "Rhizome 027 — five-language dark foreground"
+    },
+    {
+      "apple_photos": "unverified",
+      "assets": [],
+      "duration_seconds": null,
+      "id": "portrait-five-act",
+      "notes": "A five-act text is archived; a completed narration/video matching the selected text is not verified.",
+      "production": "planned",
+      "publication": null,
+      "title": "La place après le feu — Cinq actes (portrait film)"
+    },
+    {
+      "apple_photos": "unverified",
+      "assets": [
+        {
+          "id": "frankie-silent-video",
+          "storage": "studio_external_unavailable",
+          "type": "video"
+        }
+      ],
+      "duration_seconds": 60,
+      "id": "frankie-silent",
+      "notes": "Earlier private 60-second no-face white-dress draft; no local VM copy verified.",
+      "production": "review",
+      "publication": null,
+      "title": "Frankie / Francesca — silent draft"
+    },
+    {
+      "apple_photos": "unverified",
+      "assets": [],
+      "duration_seconds": null,
+      "id": "frankie-restage",
+      "notes": "Separate from the silent draft; no completed new cut verified.",
+      "production": "planned",
+      "publication": null,
+      "title": "Frankie / Francesca — restage"
+    }
+  ]
+}

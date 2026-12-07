@@ -2,3 +2,4 @@ __pycache__/
 dashboard.html
 .env
 *.bundle
+gallery-local.json

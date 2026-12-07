@@ -69,3 +69,62 @@ you do not intend to retain in Git; deleting a working file does not erase
 commit history. Keep generated dashboards and bundles local.
 
 Run tests: `python3 -m unittest discover -s tests -v`.
+
+## VM gallery and Mac mirrors
+
+The cloud VM is the working home. Keep original video, audio, scripts, planning
+and production assets outside the Git repository on the VM. The tracked
+`gallery.json` contains a seed inventory with asset IDs and verified checksums
+where the actual file is present. `gallery-local.json` is a private, ignored
+VM file that maps those IDs to real VM paths; it is not part of the bundle or
+Mac mirror. Neither gallery manifest nor dashboard embeds video.
+
+```sh
+python3 gallery.py list
+python3 gallery.py verify-local grace-01-video
+python3 gallery.py stage grace-01-video --directory /private/local/transfer/folder
+```
+
+The staging command copies exactly one verified asset, refuses overwrite, and
+writes a checksum receipt. That receipt does **not** prove any Photos import.
+Transfer the chosen file using a private authorized file-transfer route, verify
+its SHA-256 and bytes on the receiving Mac, and import with Photos → File →
+Import. Confirm the imported video opens and the intended album contains it
+before recording an import receipt. Preserve the original VM file. For
+assets stored elsewhere, first retrieve the exact approved cut; do not
+substitute an older or similar edit.
+
+To mirror the **app only**, first review Git status and commit only intended
+app/index files. Generate a new dated bundle on the VM and verify it:
+
+```sh
+git bundle create Holderlin-app-YYYYMMDD.bundle main
+git bundle verify Holderlin-app-YYYYMMDD.bundle
+```
+
+Transfer that file privately to **Studio first**, then Mini and Air.
+On each connected Mac, choose a private local project directory. For a first
+mirror:
+
+```sh
+git clone Holderlin-app-YYYYMMDD.bundle Holderlin
+cd Holderlin
+git remote remove origin  # optional: avoid a stale transfer-file remote
+python3 holderlin.py check
+python3 gallery.py check
+git rev-parse HEAD
+```
+
+For updates, preserve local work. Check that the working tree is clean, then:
+
+```sh
+git fetch /path/to/Holderlin-app-YYYYMMDD.bundle main
+git merge --ff-only FETCH_HEAD
+python3 holderlin.py check
+git rev-parse HEAD
+```
+
+Compare that SHA to the VM main SHA on every host. If the mirror diverged,
+stop rather than reset/force. Copy only a clean app bundle built **before**
+importing any sensitive history (or intentionally keep approved private
+history in a separate local repository). No public Git remote is needed.
