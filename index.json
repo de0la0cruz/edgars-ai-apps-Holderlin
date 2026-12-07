@@ -1,0 +1,72 @@
+{
+  "apps": {
+    "ditto": {
+      "name": "Ditto",
+      "nodes": [],
+      "theme": "General and uncategorized"
+    },
+    "eevee": {
+      "name": "Eevee",
+      "nodes": [
+        "task-0d211221cbeade9a0f1b349b"
+      ],
+      "theme": "Family and home"
+    },
+    "espeon": {
+      "name": "Espeon",
+      "nodes": [
+        "task-d117f7bbf41a8b45bd2c3768"
+      ],
+      "theme": "Creative work and publishing"
+    },
+    "noctowl": {
+      "name": "Noctowl",
+      "nodes": [],
+      "theme": "Research and reading"
+    },
+    "porygon": {
+      "name": "Porygon",
+      "nodes": [
+        "task-6e8b2f0ee44e03d2b1f43044"
+      ],
+      "theme": "Tools, archives and infrastructure"
+    }
+  },
+  "nodes": {
+    "task-0d211221cbeade9a0f1b349b": {
+      "app": "eevee",
+      "created": "2026-12-07T21:35:01.080505+00:00",
+      "id": "task-0d211221cbeade9a0f1b349b",
+      "kind": "task",
+      "linked": [
+        "task-6e8b2f0ee44e03d2b1f43044"
+      ],
+      "path": "trees/eevee/task-0d211221cbeade9a0f1b349b/",
+      "source": ""
+    },
+    "task-6e8b2f0ee44e03d2b1f43044": {
+      "app": "porygon",
+      "created": "2026-12-07T21:35:01.081332+00:00",
+      "id": "task-6e8b2f0ee44e03d2b1f43044",
+      "kind": "task",
+      "linked": [
+        "task-0d211221cbeade9a0f1b349b",
+        "task-d117f7bbf41a8b45bd2c3768"
+      ],
+      "path": "trees/porygon/task-6e8b2f0ee44e03d2b1f43044/",
+      "source": ""
+    },
+    "task-d117f7bbf41a8b45bd2c3768": {
+      "app": "espeon",
+      "created": "2026-12-07T21:35:01.079616+00:00",
+      "id": "task-d117f7bbf41a8b45bd2c3768",
+      "kind": "task",
+      "linked": [
+        "task-6e8b2f0ee44e03d2b1f43044"
+      ],
+      "path": "trees/espeon/task-d117f7bbf41a8b45bd2c3768/",
+      "source": ""
+    }
+  },
+  "title": "Hölderlin"
+}

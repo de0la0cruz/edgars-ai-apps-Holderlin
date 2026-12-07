@@ -1,0 +1,1 @@
+Create a private, sanitized archive of the recoverable written chat in a local Git repository.
