@@ -142,3 +142,5 @@ and next steps. `crew.json` is a manually verified snapshot, not worker
 telemetry. Update the timestamp and corresponding facts together.
 The names Hölderlin 1–6 are worker roles, Hölderlin 7 is the coordinator,
 and Pokémon names apply only to the mini-apps.
+
+See [EVENT-LOG.md](EVENT-LOG.md) for the private local hash-chained event journal and the optional Cosmos design.
