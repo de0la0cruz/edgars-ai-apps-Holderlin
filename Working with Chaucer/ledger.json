@@ -1,0 +1,5 @@
+[
+ {"id":"MAILBOX","posted":true,"acknowledged":true,"completed":true,"note":"Written receipt verified; no implied engineering execution."},
+ {"id":"REVIEW","posted":true,"acknowledged":true,"completed":false,"note":"Exact checkout identified; an independent run is pending."},
+ {"id":"SYNC","posted":true,"acknowledged":true,"completed":false,"note":"Local bytes verified; remote receipt is separate."}
+]
